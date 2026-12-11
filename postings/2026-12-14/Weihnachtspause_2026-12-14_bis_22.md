@@ -3,15 +3,17 @@
 Fakten (Laura, 11.12.2026): letzter Öffnungstag Di 22.12.2026 · wieder da ab Mo 04.01.2027 · Weihnachtsmarkt im Dorf gegenüber vom Rathaus, Team war schon dort, Jahresausklang am letzten Arbeitstag dort wie jedes Jahr.
 Ansprache: neutral (wir-Form, kein Du/Sie), da Mandanten und Bewerber gleichermaßen betroffen.
 
-## Posting-Plan
-| Datum | Uhrzeit | Kanal | Datei | Modus |
-|---|---|---|---|---|
-| Mo 14.12. | 07:00 | IG Feed | SHBB-SPO_Feed_Weihnachtspause.png | Automatisch |
-| Mo 14.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_A_Ankuendigung.png | Automatisch |
-| Mi 16.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_B_Erinnerung.png | Automatisch |
-| Fr 18.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_A_Ankuendigung.png | Automatisch |
-| So 20.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_B_Erinnerung.png | Automatisch |
-| Di 22.12. | 07:30 | IG Story | SHBB-SPO_Story_2026-12-22_Weihnachtspause_C_Letzter-Tag.png | Automatisch |
+## Eingeplant (Buffer, 11.12.2026)
+| Datum | Uhrzeit | Kanal | Datei | Modus | Buffer-ID | Status |
+|---|---|---|---|---|---|---|
+| Mo 14.12. | 07:00 | IG Feed | SHBB-SPO_Feed_Weihnachtspause.png | Automatisch | 6b1baa89623bb28540551cf9 | scheduled |
+| Mo 14.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_A_Ankuendigung.png | Automatisch | 6b1baa9c8bef3245b3640e14 | scheduled |
+| Mi 16.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_B_Erinnerung.png | Automatisch | 6b1baa9dd26164b7b9f382c5 | scheduled |
+| Fr 18.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_A_Ankuendigung.png | Automatisch | 6b1baa9d661563a3c28fc5c3 | scheduled |
+| So 20.12. | 07:30 | IG Story | SHBB-SPO_Story_Weihnachtspause_B_Erinnerung.png | Automatisch | 6b1baa9ef8a960ad80f5e7d7 | scheduled |
+| Di 22.12. | 07:30 | IG Story | SHBB-SPO_Story_2026-12-22_Weihnachtspause_C_Letzter-Tag.png | Automatisch | 6b1baa9ef8a960ad80f5e7e0 | scheduled |
+
+GitHub: postings/2026-12-14/ (Feed, Story A), postings/2026-12-16/ (Story B), postings/2026-12-22/ (Story C).
 
 Ohne Kontakt-Story K2 (Karriere passt nicht zur Schließzeit). Abend-Stories 19:00 bleiben unverändert.
 
